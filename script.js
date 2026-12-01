@@ -2,10 +2,8 @@
 // Typing Effect
 // ==========================
 
-const message = `Happy National Princess Day Mere Potato ! 🫂
+const message = `maaf krr do mere maa ! 🫂
 
-The most beautiful day for me 🌍💗
-Happy National Princess Day meri Potato 👸🎀
 My one and only Princess 👑🫶🏻.
 
 Meri pyaari si cute si baccha  ❤️
@@ -28,12 +26,7 @@ Tera support krunga or haan kalesh bhi tere se hi krunga hehehe.
 Kyuki uh r my maal babe 😁😁.
 
 
-Loveeeee youhh sooo muchhh meri Princess 👸🏻🌹
-Meri jaanemann, meri sweet potato, mere ladoo👸👸, meri duniya 🌍🫀
-Happy National Princess Day once againn 🥳🎀
-Ummmmmahahhh 💋😘💋
-
-Happy National Princess Day Mere Baccha❤️`;
+Loveeeee youhh sooo muchhh meri Princess 👸🏻`;
 
 let i = 0;
 const typing = document.getElementById("typing");
